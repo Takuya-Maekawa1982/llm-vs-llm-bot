@@ -1,0 +1,10 @@
+# Next.js App Router — the framework wires endpoints by FILE
+# CONVENTION, not by decorator or registrar call: a route.ts under
+# app/ exporting GET/POST IS the http endpoint (D-64 third mouth,
+# path-convention surfaces). Mechanics only; what http_endpoint
+# MEANS for layers stays in the preset's expected_surfaces.
+name: next
+surface: http_endpoint
+surface_paths:
+  - "app/**/route.ts"
+  - "app/route.ts"
