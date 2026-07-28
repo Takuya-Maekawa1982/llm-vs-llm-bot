@@ -1,0 +1,26 @@
+mapping:
+  app/:
+    container: app
+    layer: ui
+  components/:
+    container: components
+    layer: ui
+  # remapped persistence -> ui 2026-07-28: the advisor's better-fit
+  # (2->0 unlisted) after orchestrate's conditional key widened to
+  # react — a hook driving flows is ui daily work. Folder key so
+  # future hooks inherit the ruling.
+  hooks/:
+    container: hooks
+    layer: ui
+  instrumentation.ts:
+    container: instrumentation
+    layer: adapter
+  lib/:
+    container: lib
+    layer: adapter
+  lib/providers/:
+    container: providers
+    layer: domain
+  next-env.d.ts:
+    container: next-env.d
+    layer: adapter
