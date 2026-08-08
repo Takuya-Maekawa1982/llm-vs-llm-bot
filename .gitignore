@@ -31,3 +31,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# ArchGuard local measurement artifacts — measurements are disposable, never committed
+.archguard/
+*.bak
